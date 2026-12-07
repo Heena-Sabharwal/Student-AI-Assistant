@@ -64,7 +64,7 @@ streamlit run app.py
 
 ## Future Scope
 
-- Fine-tuning Llama 3.2 1B
+- Fine-tuning Llama 3.2 3B
 - Integration with external study files and applications
 - Improved AI-powered academic assistance
 
