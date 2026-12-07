@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Backups and installation archives
+*.zip
+*.bak
+*.before_phase*
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Testing cache
+.pytest_cache/
+
+# Editor files
+.vscode/
