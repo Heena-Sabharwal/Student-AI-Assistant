@@ -42,6 +42,12 @@ def render_agent_chat(student_id):
         st.session_state.agent_history = []
         st.session_state.agent_pending = None
         st.rerun()
+    if not st.session_state.agent_pending:
+        mode = st.radio('Chat mode', ['Academic assistant', 'PDF notes'], horizontal=True, key=f'pdf_chat_mode_{student_id}')
+        if mode == 'PDF notes':
+            from pdf_ui import render_pdf_library
+            render_pdf_library(student_id, 'chat', chat=True, model=model.strip() or DEFAULT_MODEL)
+            return
     for message in st.session_state.agent_history:
         render_message(message)
     pending = st.session_state.agent_pending
