@@ -72,6 +72,8 @@ def render_dashboard(student_id):
     with tabs[3]:
         st.subheader('Study notes')
         _table(d['notes'],[('id','Note ID'),('title','Title'),('content','Content')],'No notes saved.')
+        from pdf_ui import render_pdf_library
+        render_pdf_library(student_id, 'dashboard')
         st.subheader('Study sessions')
         _table(d['sessions'],[('id','Session ID'),('title','Title'),('subject','Subject'),('study_date','Date'),('start_time','Time'),('duration_minutes','Minutes'),('status','Status'),('notes','Notes')],'No study sessions saved.')
         st.caption('For stored file and marksheet downloads, choose the original dashboard view.')

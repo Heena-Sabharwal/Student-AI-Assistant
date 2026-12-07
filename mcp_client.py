@@ -8,7 +8,7 @@ from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
 
 PROJECT_DIR=Path(__file__).resolve().parent
-LIST_TOOLS={'list_upcoming_assignments','view_marks','find_notes','get_study_schedule_tool','list_subjects','get_semester_grades','get_timetable','list_assignments'}
+LIST_TOOLS={'list_pdf_notes','list_upcoming_assignments','view_marks','find_notes','get_study_schedule_tool','list_subjects','get_semester_grades','get_timetable','list_assignments'}
 
 
 def get_server_params():
